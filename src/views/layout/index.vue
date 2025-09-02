@@ -1,15 +1,16 @@
-<template>
-    <div>
-        我是首页
-        <!-- 二级路由出口 -->
-        <RouterView />
-    </div>
-</template>
-
 <script setup>
-import { RouterView } from 'vue-router';
 
+import LayoutNav from './components/layoutNav.vue'
+import LayoutHeader from './components/layoutHeader.vue'
+import LayoutFooter from './components/layoutFooter.vue'
 
 </script>
 
-<style lang="scss" scoped></style>
+<template>
+
+    <LayoutNav />
+    <LayoutHeader />
+    <RouterView />
+    <LayoutFooter />
+
+</template>
