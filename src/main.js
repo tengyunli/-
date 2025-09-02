@@ -5,11 +5,7 @@ import { createPinia } from 'pinia'
 
 import App from './App.vue'
 import router from './router'
-//测试接口文件
-import { getCategoryAPI } from '@/apis/testAPI'
-getCategoryAPI().then(res => {
-    console.log(res)
-})
+
 //引入样式初始化文件
 import './styles/common.scss'
 
