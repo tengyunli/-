@@ -11,7 +11,7 @@ getCategoryAPI().then(res => {
     console.log(res)
 })
 //引入样式初始化文件
-import './styles/commom.scss'
+import './styles/common.scss'
 
 const app = createApp(App)
 
